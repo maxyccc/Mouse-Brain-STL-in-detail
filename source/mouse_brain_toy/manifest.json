@@ -1,0 +1,605 @@
+{
+  "source": "Allen Institute Mouse Brain CCFv3 (ccf_2017)",
+  "scale_factor": 10.0,
+  "clearance_mm": 0.35,
+  "total_parts": 18,
+  "total_volume_cm3": 443.14,
+  "est_total_pla_grams_15pct_infill": 146.4,
+  "pairwise_collisions": 0,
+  "parts": [
+    {
+      "part_name": "HPF_left",
+      "region": "HPF",
+      "side": "left",
+      "full_name": "Hippocampal formation",
+      "color_hex": "#7ED04B",
+      "volume_mm3": 21570.9,
+      "surface_area_mm2": 5844.4,
+      "est_pla_grams_15pct_infill": 7.1,
+      "triangles": 13590,
+      "is_watertight": true,
+      "components": 1,
+      "flat_bed_extents_mm": [
+        50.6,
+        44.0,
+        50.3
+      ],
+      "sagittal_bed_contact_mm2": 2.1,
+      "assembled_bounds_mm": [
+        [
+          -50.59,
+          -38.31,
+          11.37
+        ],
+        [
+          -0.26,
+          5.74,
+          61.95
+        ]
+      ],
+      "stl_assembled": "stl_assembled/HPF_left.stl",
+      "stl_flat_on_bed": "stl_flat_on_bed/HPF_left.stl"
+    },
+    {
+      "part_name": "HPF_right",
+      "region": "HPF",
+      "side": "right",
+      "full_name": "Hippocampal formation",
+      "color_hex": "#7ED04B",
+      "volume_mm3": 21584.8,
+      "surface_area_mm2": 5848.0,
+      "est_pla_grams_15pct_infill": 7.1,
+      "triangles": 13564,
+      "is_watertight": true,
+      "components": 1,
+      "flat_bed_extents_mm": [
+        50.5,
+        44.1,
+        50.4
+      ],
+      "sagittal_bed_contact_mm2": 0.7,
+      "assembled_bounds_mm": [
+        [
+          0.28,
+          -38.31,
+          11.39
+        ],
+        [
+          50.71,
+          5.75,
+          61.93
+        ]
+      ],
+      "stl_assembled": "stl_assembled/HPF_right.stl",
+      "stl_flat_on_bed": "stl_flat_on_bed/HPF_right.stl"
+    },
+    {
+      "part_name": "TH_left",
+      "region": "TH",
+      "side": "left",
+      "full_name": "Thalamus",
+      "color_hex": "#FF7080",
+      "volume_mm3": 10429.1,
+      "surface_area_mm2": 3041.0,
+      "est_pla_grams_15pct_infill": 3.4,
+      "triangles": 7758,
+      "is_watertight": true,
+      "components": 1,
+      "flat_bed_extents_mm": [
+        29.9,
+        35.1,
+        29.4
+      ],
+      "sagittal_bed_contact_mm2": 402.1,
+      "assembled_bounds_mm": [
+        [
+          -29.37,
+          -24.34,
+          19.5
+        ],
+        [
+          0.0,
+          10.72,
+          49.43
+        ]
+      ],
+      "stl_assembled": "stl_assembled/TH_left.stl",
+      "stl_flat_on_bed": "stl_flat_on_bed/TH_left.stl"
+    },
+    {
+      "part_name": "TH_right",
+      "region": "TH",
+      "side": "right",
+      "full_name": "Thalamus",
+      "color_hex": "#FF7080",
+      "volume_mm3": 10482.4,
+      "surface_area_mm2": 3019.6,
+      "est_pla_grams_15pct_infill": 3.5,
+      "triangles": 7448,
+      "is_watertight": true,
+      "components": 1,
+      "flat_bed_extents_mm": [
+        29.9,
+        35.1,
+        29.3
+      ],
+      "sagittal_bed_contact_mm2": 402.1,
+      "assembled_bounds_mm": [
+        [
+          0.0,
+          -24.36,
+          19.5
+        ],
+        [
+          29.32,
+          10.75,
+          49.42
+        ]
+      ],
+      "stl_assembled": "stl_assembled/TH_right.stl",
+      "stl_flat_on_bed": "stl_flat_on_bed/TH_right.stl"
+    },
+    {
+      "part_name": "HY_left",
+      "region": "HY",
+      "side": "left",
+      "full_name": "Hypothalamus",
+      "color_hex": "#E64438",
+      "volume_mm3": 7698.2,
+      "surface_area_mm2": 2988.0,
+      "est_pla_grams_15pct_infill": 2.5,
+      "triangles": 7566,
+      "is_watertight": true,
+      "components": 1,
+      "flat_bed_extents_mm": [
+        33.0,
+        39.5,
+        25.0
+      ],
+      "sagittal_bed_contact_mm2": 595.5,
+      "assembled_bounds_mm": [
+        [
+          -25.0,
+          -18.73,
+          1.36
+        ],
+        [
+          0.0,
+          20.76,
+          34.37
+        ]
+      ],
+      "stl_assembled": "stl_assembled/HY_left.stl",
+      "stl_flat_on_bed": "stl_flat_on_bed/HY_left.stl"
+    },
+    {
+      "part_name": "HY_right",
+      "region": "HY",
+      "side": "right",
+      "full_name": "Hypothalamus",
+      "color_hex": "#E64438",
+      "volume_mm3": 7766.5,
+      "surface_area_mm2": 2992.7,
+      "est_pla_grams_15pct_infill": 2.6,
+      "triangles": 7426,
+      "is_watertight": true,
+      "components": 1,
+      "flat_bed_extents_mm": [
+        32.7,
+        39.5,
+        25.0
+      ],
+      "sagittal_bed_contact_mm2": 595.7,
+      "assembled_bounds_mm": [
+        [
+          0.0,
+          -18.77,
+          1.36
+        ],
+        [
+          25.03,
+          20.78,
+          34.1
+        ]
+      ],
+      "stl_assembled": "stl_assembled/HY_right.stl",
+      "stl_flat_on_bed": "stl_flat_on_bed/HY_right.stl"
+    },
+    {
+      "part_name": "STR_left",
+      "region": "STR",
+      "side": "left",
+      "full_name": "Striatum",
+      "color_hex": "#98D6F9",
+      "volume_mm3": 23246.2,
+      "surface_area_mm2": 7253.7,
+      "est_pla_grams_15pct_infill": 7.7,
+      "triangles": 18580,
+      "is_watertight": true,
+      "components": 1,
+      "flat_bed_extents_mm": [
+        49.8,
+        43.8,
+        39.3
+      ],
+      "sagittal_bed_contact_mm2": 208.1,
+      "assembled_bounds_mm": [
+        [
+          -39.33,
+          -10.75,
+          0.76
+        ],
+        [
+          0.0,
+          33.0,
+          50.55
+        ]
+      ],
+      "stl_assembled": "stl_assembled/STR_left.stl",
+      "stl_flat_on_bed": "stl_flat_on_bed/STR_left.stl"
+    },
+    {
+      "part_name": "STR_right",
+      "region": "STR",
+      "side": "right",
+      "full_name": "Striatum",
+      "color_hex": "#98D6F9",
+      "volume_mm3": 23277.2,
+      "surface_area_mm2": 7261.6,
+      "est_pla_grams_15pct_infill": 7.7,
+      "triangles": 18490,
+      "is_watertight": true,
+      "components": 1,
+      "flat_bed_extents_mm": [
+        49.8,
+        43.8,
+        39.5
+      ],
+      "sagittal_bed_contact_mm2": 208.1,
+      "assembled_bounds_mm": [
+        [
+          0.0,
+          -10.8,
+          0.75
+        ],
+        [
+          39.48,
+          32.99,
+          50.54
+        ]
+      ],
+      "stl_assembled": "stl_assembled/STR_right.stl",
+      "stl_flat_on_bed": "stl_flat_on_bed/STR_right.stl"
+    },
+    {
+      "part_name": "MB_left",
+      "region": "MB",
+      "side": "left",
+      "full_name": "Midbrain",
+      "color_hex": "#FF64FF",
+      "volume_mm3": 18670.8,
+      "surface_area_mm2": 5091.9,
+      "est_pla_grams_15pct_infill": 6.2,
+      "triangles": 13262,
+      "is_watertight": true,
+      "components": 1,
+      "flat_bed_extents_mm": [
+        50.8,
+        37.0,
+        25.3
+      ],
+      "sagittal_bed_contact_mm2": 912.3,
+      "assembled_bounds_mm": [
+        [
+          -25.32,
+          -44.91,
+          14.73
+        ],
+        [
+          0.0,
+          -7.89,
+          65.52
+        ]
+      ],
+      "stl_assembled": "stl_assembled/MB_left.stl",
+      "stl_flat_on_bed": "stl_flat_on_bed/MB_left.stl"
+    },
+    {
+      "part_name": "MB_right",
+      "region": "MB",
+      "side": "right",
+      "full_name": "Midbrain",
+      "color_hex": "#FF64FF",
+      "volume_mm3": 18787.9,
+      "surface_area_mm2": 5100.8,
+      "est_pla_grams_15pct_infill": 6.2,
+      "triangles": 13168,
+      "is_watertight": true,
+      "components": 1,
+      "flat_bed_extents_mm": [
+        50.9,
+        37.0,
+        25.4
+      ],
+      "sagittal_bed_contact_mm2": 912.1,
+      "assembled_bounds_mm": [
+        [
+          0.0,
+          -44.86,
+          14.69
+        ],
+        [
+          25.44,
+          -7.86,
+          65.57
+        ]
+      ],
+      "stl_assembled": "stl_assembled/MB_right.stl",
+      "stl_flat_on_bed": "stl_flat_on_bed/MB_right.stl"
+    },
+    {
+      "part_name": "HB_left",
+      "region": "HB",
+      "side": "left",
+      "full_name": "Hindbrain (Pons + Medulla)",
+      "color_hex": "#FF9B88",
+      "volume_mm3": 25363.2,
+      "surface_area_mm2": 6743.7,
+      "est_pla_grams_15pct_infill": 8.4,
+      "triangles": 15676,
+      "is_watertight": true,
+      "components": 1,
+      "flat_bed_extents_mm": [
+        40.1,
+        46.5,
+        30.5
+      ],
+      "sagittal_bed_contact_mm2": 990.1,
+      "assembled_bounds_mm": [
+        [
+          -30.46,
+          -65.93,
+          0.47
+        ],
+        [
+          0.0,
+          -19.46,
+          40.57
+        ]
+      ],
+      "stl_assembled": "stl_assembled/HB_left.stl",
+      "stl_flat_on_bed": "stl_flat_on_bed/HB_left.stl"
+    },
+    {
+      "part_name": "HB_right",
+      "region": "HB",
+      "side": "right",
+      "full_name": "Hindbrain (Pons + Medulla)",
+      "color_hex": "#FF9B88",
+      "volume_mm3": 25484.0,
+      "surface_area_mm2": 6802.8,
+      "est_pla_grams_15pct_infill": 8.4,
+      "triangles": 15754,
+      "is_watertight": true,
+      "components": 1,
+      "flat_bed_extents_mm": [
+        40.2,
+        46.5,
+        30.5
+      ],
+      "sagittal_bed_contact_mm2": 990.0,
+      "assembled_bounds_mm": [
+        [
+          0.0,
+          -65.93,
+          0.47
+        ],
+        [
+          30.46,
+          -19.42,
+          40.64
+        ]
+      ],
+      "stl_assembled": "stl_assembled/HB_right.stl",
+      "stl_flat_on_bed": "stl_flat_on_bed/HB_right.stl"
+    },
+    {
+      "part_name": "CB_left",
+      "region": "CB",
+      "side": "left",
+      "full_name": "Cerebellum",
+      "color_hex": "#F0F080",
+      "volume_mm3": 28776.6,
+      "surface_area_mm2": 8453.8,
+      "est_pla_grams_15pct_infill": 9.5,
+      "triangles": 21090,
+      "is_watertight": true,
+      "components": 1,
+      "flat_bed_extents_mm": [
+        57.9,
+        43.4,
+        46.4
+      ],
+      "sagittal_bed_contact_mm2": 851.2,
+      "assembled_bounds_mm": [
+        [
+          -46.4,
+          -65.97,
+          9.27
+        ],
+        [
+          0.0,
+          -22.55,
+          67.17
+        ]
+      ],
+      "stl_assembled": "stl_assembled/CB_left.stl",
+      "stl_flat_on_bed": "stl_flat_on_bed/CB_left.stl"
+    },
+    {
+      "part_name": "CB_right",
+      "region": "CB",
+      "side": "right",
+      "full_name": "Cerebellum",
+      "color_hex": "#F0F080",
+      "volume_mm3": 28858.7,
+      "surface_area_mm2": 8460.7,
+      "est_pla_grams_15pct_infill": 9.5,
+      "triangles": 21558,
+      "is_watertight": true,
+      "components": 1,
+      "flat_bed_extents_mm": [
+        57.9,
+        43.5,
+        46.4
+      ],
+      "sagittal_bed_contact_mm2": 851.2,
+      "assembled_bounds_mm": [
+        [
+          0.0,
+          -65.97,
+          9.26
+        ],
+        [
+          46.38,
+          -22.52,
+          67.17
+        ]
+      ],
+      "stl_assembled": "stl_assembled/CB_right.stl",
+      "stl_flat_on_bed": "stl_flat_on_bed/CB_right.stl"
+    },
+    {
+      "part_name": "OLF_left",
+      "region": "OLF",
+      "side": "left",
+      "full_name": "Olfactory areas",
+      "color_hex": "#9AD2BD",
+      "volume_mm3": 23556.7,
+      "surface_area_mm2": 7994.5,
+      "est_pla_grams_15pct_infill": 7.8,
+      "triangles": 22348,
+      "is_watertight": true,
+      "components": 1,
+      "flat_bed_extents_mm": [
+        49.9,
+        89.9,
+        47.2
+      ],
+      "sagittal_bed_contact_mm2": 142.6,
+      "assembled_bounds_mm": [
+        [
+          -47.17,
+          -24.07,
+          0.21
+        ],
+        [
+          0.0,
+          65.86,
+          50.1
+        ]
+      ],
+      "stl_assembled": "stl_assembled/OLF_left.stl",
+      "stl_flat_on_bed": "stl_flat_on_bed/OLF_left.stl"
+    },
+    {
+      "part_name": "OLF_right",
+      "region": "OLF",
+      "side": "right",
+      "full_name": "Olfactory areas",
+      "color_hex": "#9AD2BD",
+      "volume_mm3": 23556.0,
+      "surface_area_mm2": 7895.4,
+      "est_pla_grams_15pct_infill": 7.8,
+      "triangles": 21736,
+      "is_watertight": true,
+      "components": 1,
+      "flat_bed_extents_mm": [
+        49.9,
+        90.0,
+        47.2
+      ],
+      "sagittal_bed_contact_mm2": 131.2,
+      "assembled_bounds_mm": [
+        [
+          0.0,
+          -24.16,
+          0.19
+        ],
+        [
+          47.21,
+          65.86,
+          50.1
+        ]
+      ],
+      "stl_assembled": "stl_assembled/OLF_right.stl",
+      "stl_flat_on_bed": "stl_flat_on_bed/OLF_right.stl"
+    },
+    {
+      "part_name": "Isocortex_left",
+      "region": "Isocortex",
+      "side": "left",
+      "full_name": "Cerebral cortex (Isocortex)",
+      "color_hex": "#70FF71",
+      "volume_mm3": 61986.9,
+      "surface_area_mm2": 13404.7,
+      "est_pla_grams_15pct_infill": 20.5,
+      "triangles": 34496,
+      "is_watertight": true,
+      "components": 1,
+      "flat_bed_extents_mm": [
+        53.8,
+        85.7,
+        51.9
+      ],
+      "sagittal_bed_contact_mm2": 763.0,
+      "assembled_bounds_mm": [
+        [
+          -51.85,
+          -37.85,
+          20.31
+        ],
+        [
+          0.0,
+          47.83,
+          74.13
+        ]
+      ],
+      "stl_assembled": "stl_assembled/Isocortex_left.stl",
+      "stl_flat_on_bed": "stl_flat_on_bed/Isocortex_left.stl"
+    },
+    {
+      "part_name": "Isocortex_right",
+      "region": "Isocortex",
+      "side": "right",
+      "full_name": "Cerebral cortex (Isocortex)",
+      "color_hex": "#70FF71",
+      "volume_mm3": 62044.7,
+      "surface_area_mm2": 13440.6,
+      "est_pla_grams_15pct_infill": 20.5,
+      "triangles": 35362,
+      "is_watertight": true,
+      "components": 1,
+      "flat_bed_extents_mm": [
+        53.8,
+        85.7,
+        51.9
+      ],
+      "sagittal_bed_contact_mm2": 772.6,
+      "assembled_bounds_mm": [
+        [
+          0.0,
+          -37.85,
+          20.31
+        ],
+        [
+          51.86,
+          47.84,
+          74.13
+        ]
+      ],
+      "stl_assembled": "stl_assembled/Isocortex_right.stl",
+      "stl_flat_on_bed": "stl_flat_on_bed/Isocortex_right.stl"
+    }
+  ]
+}

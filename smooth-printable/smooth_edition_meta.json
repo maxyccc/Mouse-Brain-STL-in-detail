@@ -1,0 +1,575 @@
+{
+  "sagittal_labels": {
+    "Isocortex": [
+      {
+        "label": "ORBm",
+        "area_mm2": 112.1,
+        "yz_mm": [
+          38.95,
+          38.69
+        ]
+      },
+      {
+        "label": "ILA",
+        "area_mm2": 65.8,
+        "yz_mm": [
+          31.63,
+          38.21
+        ]
+      },
+      {
+        "label": "PL",
+        "area_mm2": 132.1,
+        "yz_mm": [
+          34.95,
+          47.9
+        ]
+      },
+      {
+        "label": "ACAv",
+        "area_mm2": 174.4,
+        "yz_mm": [
+          17.84,
+          51.49
+        ]
+      },
+      {
+        "label": "ACAd",
+        "area_mm2": 210.4,
+        "yz_mm": [
+          20.12,
+          58.7
+        ]
+      },
+      {
+        "label": "RSPv",
+        "area_mm2": 242.1,
+        "yz_mm": [
+          -6.1,
+          63.39
+        ]
+      },
+      {
+        "label": "RSPd",
+        "area_mm2": 13.4,
+        "yz_mm": [
+          3.4,
+          66.59
+        ]
+      }
+    ],
+    "CB": [
+      {
+        "label": "LING",
+        "area_mm2": 15.8,
+        "yz_mm": [
+          -47.2,
+          35.13
+        ]
+      },
+      {
+        "label": "CENT2",
+        "area_mm2": 80.7,
+        "yz_mm": [
+          -41.76,
+          41.53
+        ]
+      },
+      {
+        "label": "CENT3",
+        "area_mm2": 122.4,
+        "yz_mm": [
+          -45.73,
+          49.4
+        ]
+      },
+      {
+        "label": "CUL4,5",
+        "area_mm2": 192.2,
+        "yz_mm": [
+          -50.13,
+          55.86
+        ]
+      },
+      {
+        "label": "DEC",
+        "area_mm2": 119.6,
+        "yz_mm": [
+          -58.0,
+          54.78
+        ]
+      },
+      {
+        "label": "FOTU",
+        "area_mm2": 34.8,
+        "yz_mm": [
+          -62.94,
+          48.56
+        ]
+      },
+      {
+        "label": "PYR",
+        "area_mm2": 55.6,
+        "yz_mm": [
+          -62.38,
+          41.41
+        ]
+      },
+      {
+        "label": "UVU",
+        "area_mm2": 104.6,
+        "yz_mm": [
+          -60.56,
+          33.1
+        ]
+      },
+      {
+        "label": "NOD",
+        "area_mm2": 69.0,
+        "yz_mm": [
+          -53.06,
+          32.78
+        ]
+      }
+    ],
+    "MB": [
+      {
+        "label": "SCsg",
+        "area_mm2": 38.3,
+        "yz_mm": [
+          -25.92,
+          59.76
+        ]
+      },
+      {
+        "label": "SCop",
+        "area_mm2": 22.5,
+        "yz_mm": [
+          -25.7,
+          57.62
+        ]
+      },
+      {
+        "label": "SCig",
+        "area_mm2": 38.7,
+        "yz_mm": [
+          -24.48,
+          55.39
+        ]
+      },
+      {
+        "label": "SCdg",
+        "area_mm2": 25.8,
+        "yz_mm": [
+          -27.5,
+          53.76
+        ]
+      },
+      {
+        "label": "PAG",
+        "area_mm2": 300.6,
+        "yz_mm": [
+          -22.5,
+          43.84
+        ]
+      },
+      {
+        "label": "DR",
+        "area_mm2": 61.8,
+        "yz_mm": [
+          -32.41,
+          37.59
+        ]
+      },
+      {
+        "label": "IPN",
+        "area_mm2": 58.4,
+        "yz_mm": [
+          -20.94,
+          21.54
+        ]
+      },
+      {
+        "label": "RL_CLI",
+        "area_mm2": 69.9,
+        "yz_mm": [
+          -21.44,
+          29.41
+        ]
+      }
+    ],
+    "HB": [
+      {
+        "label": "GRN",
+        "area_mm2": 110.6,
+        "yz_mm": [
+          -46.02,
+          15.41
+        ]
+      },
+      {
+        "label": "CS",
+        "area_mm2": 80.9,
+        "yz_mm": [
+          -29.31,
+          23.21
+        ]
+      },
+      {
+        "label": "IO",
+        "area_mm2": 51.1,
+        "yz_mm": [
+          -55.9,
+          6.85
+        ]
+      },
+      {
+        "label": "XII",
+        "area_mm2": 29.8,
+        "yz_mm": [
+          -59.83,
+          18.08
+        ]
+      },
+      {
+        "label": "NTS",
+        "area_mm2": 23.0,
+        "yz_mm": [
+          -61.39,
+          21.94
+        ]
+      },
+      {
+        "label": "TRN",
+        "area_mm2": 29.6,
+        "yz_mm": [
+          -27.75,
+          15.22
+        ]
+      },
+      {
+        "label": "PG",
+        "area_mm2": 20.9,
+        "yz_mm": [
+          -24.85,
+          12.54
+        ]
+      },
+      {
+        "label": "PCG",
+        "area_mm2": 27.2,
+        "yz_mm": [
+          -40.25,
+          31.22
+        ]
+      },
+      {
+        "label": "RPO",
+        "area_mm2": 37.1,
+        "yz_mm": [
+          -36.07,
+          25.03
+        ]
+      }
+    ],
+    "TH": [
+      {
+        "label": "PVT",
+        "area_mm2": 104.1,
+        "yz_mm": [
+          1.94,
+          36.49
+        ]
+      },
+      {
+        "label": "IMD",
+        "area_mm2": 67.4,
+        "yz_mm": [
+          -3.02,
+          35.39
+        ]
+      },
+      {
+        "label": "CM",
+        "area_mm2": 46.0,
+        "yz_mm": [
+          0.02,
+          31.38
+        ]
+      },
+      {
+        "label": "RE",
+        "area_mm2": 45.6,
+        "yz_mm": [
+          1.64,
+          24.97
+        ]
+      },
+      {
+        "label": "Xi",
+        "area_mm2": 41.4,
+        "yz_mm": [
+          1.13,
+          23.17
+        ]
+      },
+      {
+        "label": "RH",
+        "area_mm2": 21.9,
+        "yz_mm": [
+          -0.42,
+          28.37
+        ]
+      },
+      {
+        "label": "MH",
+        "area_mm2": 15.2,
+        "yz_mm": [
+          -4.33,
+          45.27
+        ]
+      },
+      {
+        "label": "SPA",
+        "area_mm2": 28.1,
+        "yz_mm": [
+          -9.29,
+          33.24
+        ]
+      }
+    ],
+    "HY": [
+      {
+        "label": "PVH",
+        "area_mm2": 37.8,
+        "yz_mm": [
+          5.41,
+          18.61
+        ]
+      },
+      {
+        "label": "ARH",
+        "area_mm2": 44.6,
+        "yz_mm": [
+          -3.44,
+          5.7
+        ]
+      },
+      {
+        "label": "PH",
+        "area_mm2": 44.4,
+        "yz_mm": [
+          -10.78,
+          21.87
+        ]
+      },
+      {
+        "label": "MM",
+        "area_mm2": 45.4,
+        "yz_mm": [
+          -14.86,
+          14.69
+        ]
+      },
+      {
+        "label": "SUM",
+        "area_mm2": 20.2,
+        "yz_mm": [
+          -12.86,
+          18.27
+        ]
+      },
+      {
+        "label": "AVPV",
+        "area_mm2": 30.4,
+        "yz_mm": [
+          16.49,
+          11.73
+        ]
+      },
+      {
+        "label": "PVpo",
+        "area_mm2": 68.4,
+        "yz_mm": [
+          10.8,
+          13.75
+        ]
+      },
+      {
+        "label": "PVi",
+        "area_mm2": 128.5,
+        "yz_mm": [
+          -2.59,
+          12.69
+        ]
+      },
+      {
+        "label": "PVa",
+        "area_mm2": 32.4,
+        "yz_mm": [
+          5.75,
+          11.8
+        ]
+      }
+    ],
+    "STR": [
+      {
+        "label": "LSr",
+        "area_mm2": 55.2,
+        "yz_mm": [
+          17.29,
+          39.48
+        ]
+      },
+      {
+        "label": "SF",
+        "area_mm2": 45.9,
+        "yz_mm": [
+          12.23,
+          40.68
+        ]
+      }
+    ],
+    "OLF": [
+      {
+        "label": "MOB",
+        "area_mm2": 103.1,
+        "yz_mm": [
+          45.16,
+          28.91
+        ]
+      },
+      {
+        "label": "TTd",
+        "area_mm2": 76.6,
+        "yz_mm": [
+          30.68,
+          26.8
+        ]
+      },
+      {
+        "label": "TTv",
+        "area_mm2": 24.3,
+        "yz_mm": [
+          33.34,
+          16.95
+        ]
+      },
+      {
+        "label": "DP",
+        "area_mm2": 33.6,
+        "yz_mm": [
+          29.62,
+          32.62
+        ]
+      },
+      {
+        "label": "AON",
+        "area_mm2": 14.2,
+        "yz_mm": [
+          35.46,
+          19.82
+        ]
+      }
+    ]
+  },
+  "stats": [
+    {
+      "part": "TH_left",
+      "black_grams": 0.11,
+      "z_max_mm": 0.6,
+      "overlap": 0.0
+    },
+    {
+      "part": "TH_right",
+      "black_grams": 0.11,
+      "z_max_mm": 0.6,
+      "overlap": 0.0
+    },
+    {
+      "part": "HY_left",
+      "black_grams": 0.15,
+      "z_max_mm": 0.6,
+      "overlap": 0.0
+    },
+    {
+      "part": "HY_right",
+      "black_grams": 0.15,
+      "z_max_mm": 0.6,
+      "overlap": 0.0
+    },
+    {
+      "part": "STR_left",
+      "black_grams": 0.07,
+      "z_max_mm": 0.6,
+      "overlap": 0.0
+    },
+    {
+      "part": "STR_right",
+      "black_grams": 0.06,
+      "z_max_mm": 0.6,
+      "overlap": 0.0
+    },
+    {
+      "part": "MB_left",
+      "black_grams": 0.24,
+      "z_max_mm": 0.6,
+      "overlap": 0.0
+    },
+    {
+      "part": "MB_right",
+      "black_grams": 0.24,
+      "z_max_mm": 0.6,
+      "overlap": 0.000109
+    },
+    {
+      "part": "HB_left",
+      "black_grams": 0.24,
+      "z_max_mm": 0.6,
+      "overlap": 0.0
+    },
+    {
+      "part": "HB_right",
+      "black_grams": 0.23,
+      "z_max_mm": 0.6,
+      "overlap": 0.0
+    },
+    {
+      "part": "CB_left",
+      "black_grams": 0.22,
+      "z_max_mm": 0.6,
+      "overlap": 0.0
+    },
+    {
+      "part": "CB_right",
+      "black_grams": 0.22,
+      "z_max_mm": 0.6,
+      "overlap": 0.0
+    },
+    {
+      "part": "OLF_left",
+      "black_grams": 0.13,
+      "z_max_mm": 0.6,
+      "overlap": 0.0
+    },
+    {
+      "part": "OLF_right",
+      "black_grams": 0.13,
+      "z_max_mm": 0.6,
+      "overlap": 0.0
+    },
+    {
+      "part": "Isocortex_left",
+      "black_grams": 0.15,
+      "z_max_mm": 0.6,
+      "overlap": 0.0
+    },
+    {
+      "part": "Isocortex_right",
+      "black_grams": 0.15,
+      "z_max_mm": 0.6,
+      "overlap": 0.0
+    }
+  ],
+  "max_pairwise_overlap_mm3": 0.0
+}

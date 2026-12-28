@@ -1,0 +1,14 @@
+# Local safety archive of development-only files
+_dev/
+
+# Python build artifacts
+__pycache__/
+*.py[cod]
+.pydeps/
+.tmp/
+.venv/
+*.egg-info/
+
+# OS/editor clutter
+.DS_Store
+Thumbs.db

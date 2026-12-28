@@ -1,0 +1,264 @@
+[
+  {
+    "part_name": "HPF_left",
+    "region": "HPF",
+    "side": "left",
+    "grooved": true,
+    "triangles": 83940,
+    "volume_mm3": 21353.5,
+    "watertight": true,
+    "subregions": [
+      "SUB-RHP",
+      "CA1",
+      "CA3",
+      "DG",
+      "ENT"
+    ]
+  },
+  {
+    "part_name": "HPF_right",
+    "region": "HPF",
+    "side": "right",
+    "grooved": true,
+    "triangles": 85820,
+    "volume_mm3": 21366.6,
+    "watertight": true,
+    "subregions": [
+      "SUB-RHP",
+      "CA1",
+      "CA3",
+      "DG",
+      "ENT"
+    ]
+  },
+  {
+    "part_name": "TH_left",
+    "region": "TH",
+    "side": "left",
+    "grooved": false,
+    "triangles": 7758,
+    "volume_mm3": 10429.1,
+    "watertight": true,
+    "subregions": []
+  },
+  {
+    "part_name": "TH_right",
+    "region": "TH",
+    "side": "right",
+    "grooved": false,
+    "triangles": 7448,
+    "volume_mm3": 10482.4,
+    "watertight": true,
+    "subregions": []
+  },
+  {
+    "part_name": "HY_left",
+    "region": "HY",
+    "side": "left",
+    "grooved": false,
+    "triangles": 7566,
+    "volume_mm3": 7698.2,
+    "watertight": true,
+    "subregions": []
+  },
+  {
+    "part_name": "HY_right",
+    "region": "HY",
+    "side": "right",
+    "grooved": false,
+    "triangles": 7426,
+    "volume_mm3": 7766.5,
+    "watertight": true,
+    "subregions": []
+  },
+  {
+    "part_name": "STR_left",
+    "region": "STR",
+    "side": "left",
+    "grooved": true,
+    "triangles": 58284,
+    "volume_mm3": 23119.2,
+    "watertight": true,
+    "subregions": [
+      "CP",
+      "ACB-OT",
+      "LSX-sAMY"
+    ]
+  },
+  {
+    "part_name": "STR_right",
+    "region": "STR",
+    "side": "right",
+    "grooved": true,
+    "triangles": 59462,
+    "volume_mm3": 23146.6,
+    "watertight": true,
+    "subregions": [
+      "CP",
+      "ACB-OT",
+      "LSX-sAMY"
+    ]
+  },
+  {
+    "part_name": "MB_left",
+    "region": "MB",
+    "side": "left",
+    "grooved": true,
+    "triangles": 69248,
+    "volume_mm3": 18508.5,
+    "watertight": true,
+    "subregions": [
+      "MB-tegm",
+      "SC",
+      "IC",
+      "PAG"
+    ]
+  },
+  {
+    "part_name": "MB_right",
+    "region": "MB",
+    "side": "right",
+    "grooved": true,
+    "triangles": 68878,
+    "volume_mm3": 18629.2,
+    "watertight": true,
+    "subregions": [
+      "MB-tegm",
+      "SC",
+      "IC",
+      "PAG"
+    ]
+  },
+  {
+    "part_name": "HB_left",
+    "region": "HB",
+    "side": "left",
+    "grooved": true,
+    "triangles": 53130,
+    "volume_mm3": 25254.3,
+    "watertight": true,
+    "subregions": [
+      "P (Pons)",
+      "MY (Medulla)"
+    ]
+  },
+  {
+    "part_name": "HB_right",
+    "region": "HB",
+    "side": "right",
+    "grooved": true,
+    "triangles": 52854,
+    "volume_mm3": 25376.3,
+    "watertight": true,
+    "subregions": [
+      "P (Pons)",
+      "MY (Medulla)"
+    ]
+  },
+  {
+    "part_name": "CB_left",
+    "region": "CB",
+    "side": "left",
+    "grooved": true,
+    "triangles": 69332,
+    "volume_mm3": 28626.4,
+    "watertight": true,
+    "subregions": [
+      "HEM",
+      "VERM"
+    ]
+  },
+  {
+    "part_name": "CB_right",
+    "region": "CB",
+    "side": "right",
+    "grooved": true,
+    "triangles": 67158,
+    "volume_mm3": 28708.5,
+    "watertight": true,
+    "subregions": [
+      "HEM",
+      "VERM"
+    ]
+  },
+  {
+    "part_name": "OLF_left",
+    "region": "OLF",
+    "side": "left",
+    "grooved": true,
+    "triangles": 56998,
+    "volume_mm3": 23441.5,
+    "watertight": true,
+    "subregions": [
+      "PIR-OLF",
+      "MOB"
+    ]
+  },
+  {
+    "part_name": "OLF_right",
+    "region": "OLF",
+    "side": "right",
+    "grooved": true,
+    "triangles": 51204,
+    "volume_mm3": 23452.3,
+    "watertight": true,
+    "subregions": [
+      "PIR-OLF",
+      "MOB"
+    ]
+  },
+  {
+    "part_name": "Isocortex_left",
+    "region": "Isocortex",
+    "side": "left",
+    "grooved": true,
+    "triangles": 140764,
+    "volume_mm3": 61664.6,
+    "watertight": true,
+    "subregions": [
+      "SSp-body",
+      "wS1 (SSp-bfd)",
+      "SSs",
+      "VIS-hi",
+      "VISp (V1)",
+      "MOp (M1)",
+      "MOs (M2)",
+      "AUD-hi",
+      "AUDp (A1)",
+      "RSP",
+      "ACA",
+      "mPFC",
+      "ORB-FRP",
+      "PTLp",
+      "AI-GU-VISC",
+      "TEa-PERI-ECT"
+    ]
+  },
+  {
+    "part_name": "Isocortex_right",
+    "region": "Isocortex",
+    "side": "right",
+    "grooved": true,
+    "triangles": 143292,
+    "volume_mm3": 61722.9,
+    "watertight": true,
+    "subregions": [
+      "SSp-body",
+      "wS1 (SSp-bfd)",
+      "SSs",
+      "VIS-hi",
+      "VISp (V1)",
+      "MOp (M1)",
+      "MOs (M2)",
+      "AUD-hi",
+      "AUDp (A1)",
+      "RSP",
+      "ACA",
+      "mPFC",
+      "ORB-FRP",
+      "PTLp",
+      "AI-GU-VISC",
+      "TEa-PERI-ECT"
+    ]
+  }
+]

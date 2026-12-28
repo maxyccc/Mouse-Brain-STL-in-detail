@@ -1,0 +1,524 @@
+{
+  "midline_hidden": [
+    {
+      "name": "Isocortex_midline",
+      "type": "hidden_flat",
+      "pos": [
+        0.0,
+        24.792,
+        51.965
+      ],
+      "normal_a_to_b": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "min_wall_mm": 3.71,
+      "region": "Isocortex"
+    },
+    {
+      "name": "CB_midline",
+      "type": "hidden_flat",
+      "pos": [
+        0.0,
+        -49.949,
+        43.692
+      ],
+      "normal_a_to_b": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "min_wall_mm": 3.7,
+      "region": "CB"
+    },
+    {
+      "name": "HB_midline",
+      "type": "hidden_flat",
+      "pos": [
+        0.0,
+        -46.765,
+        20.044
+      ],
+      "normal_a_to_b": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "min_wall_mm": 3.71,
+      "region": "HB"
+    }
+  ],
+  "coronal_hidden": [
+    {
+      "name": "MB_left_coronal",
+      "type": "hidden_flat",
+      "pos": [
+        -7.325,
+        -18.122,
+        45.461
+      ],
+      "normal_a_to_b": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "min_wall_mm": 2.66,
+      "region": "MB",
+      "y_cut": -18.122
+    },
+    {
+      "name": "TH_left_coronal",
+      "type": "hidden_flat",
+      "pos": [
+        -18.125,
+        -6.622,
+        38.882
+      ],
+      "normal_a_to_b": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "min_wall_mm": 1.96,
+      "region": "TH",
+      "y_cut": -6.622
+    }
+  ],
+  "right_curved": [
+    {
+      "name": "STR_OLF_right",
+      "type": "curved_glue",
+      "part_a": "STR_right",
+      "part_b": "OLF_right",
+      "pos_mid": [
+        7.109,
+        30.606,
+        17.07
+      ],
+      "pos_a": [
+        7.371,
+        30.464,
+        17.151
+      ],
+      "pos_b": [
+        6.848,
+        30.747,
+        16.99
+      ],
+      "axis_a_to_b": [
+        -0.1312,
+        0.9914,
+        0.001
+      ],
+      "min_wall_mm": 2.62
+    },
+    {
+      "name": "OLF_Isocortex_right",
+      "type": "curved_glue",
+      "part_a": "OLF_right",
+      "part_b": "Isocortex_right",
+      "pos_mid": [
+        11.979,
+        44.265,
+        42.037
+      ],
+      "pos_a": [
+        12.118,
+        44.324,
+        41.748
+      ],
+      "pos_b": [
+        11.839,
+        44.207,
+        42.327
+      ],
+      "axis_a_to_b": [
+        0.1728,
+        -0.8375,
+        0.5184
+      ],
+      "min_wall_mm": 3.2
+    },
+    {
+      "name": "HPF_Isocortex_right",
+      "type": "curved_glue",
+      "part_a": "HPF_right",
+      "part_b": "Isocortex_right",
+      "pos_mid": [
+        42.725,
+        -20.969,
+        39.201
+      ],
+      "pos_a": [
+        42.557,
+        -20.951,
+        39.157
+      ],
+      "pos_b": [
+        42.894,
+        -20.986,
+        39.245
+      ],
+      "axis_a_to_b": [
+        0.9608,
+        -0.1097,
+        0.2546
+      ],
+      "min_wall_mm": 2.62
+    },
+    {
+      "name": "TH_HPF_right",
+      "type": "curved_glue",
+      "part_a": "TH_right",
+      "part_b": "HPF_right",
+      "pos_mid": [
+        25.902,
+        -13.687,
+        42.896
+      ],
+      "pos_a": [
+        25.652,
+        -13.445,
+        42.661
+      ],
+      "pos_b": [
+        26.152,
+        -13.93,
+        43.132
+      ],
+      "axis_a_to_b": [
+        0.7746,
+        -0.4063,
+        0.4847
+      ],
+      "min_wall_mm": 2.77
+    },
+    {
+      "name": "TH_HY_right",
+      "type": "curved_glue",
+      "part_a": "TH_right",
+      "part_b": "HY_right",
+      "pos_mid": [
+        8.211,
+        1.446,
+        22.451
+      ],
+      "pos_a": [
+        8.163,
+        1.422,
+        22.618
+      ],
+      "pos_b": [
+        8.259,
+        1.47,
+        22.285
+      ],
+      "axis_a_to_b": [
+        0.244,
+        0.1487,
+        -0.9583
+      ],
+      "min_wall_mm": 2.37
+    },
+    {
+      "name": "TH_MB_right",
+      "type": "curved_glue",
+      "part_a": "TH_right",
+      "part_b": "MB_right",
+      "pos_mid": [
+        10.582,
+        -12.654,
+        36.513
+      ],
+      "pos_a": [
+        10.585,
+        -12.391,
+        36.736
+      ],
+      "pos_b": [
+        10.58,
+        -12.917,
+        36.29
+      ],
+      "axis_a_to_b": [
+        -0.322,
+        -0.9047,
+        0.2791
+      ],
+      "min_wall_mm": 2.96
+    },
+    {
+      "name": "MB_HB_right",
+      "type": "curved_glue",
+      "part_a": "MB_right",
+      "part_b": "HB_right",
+      "pos_mid": [
+        11.143,
+        -24.254,
+        24.542
+      ],
+      "pos_a": [
+        11.328,
+        -24.124,
+        24.651
+      ],
+      "pos_b": [
+        10.958,
+        -24.383,
+        24.433
+      ],
+      "axis_a_to_b": [
+        -0.418,
+        -0.874,
+        -0.2477
+      ],
+      "min_wall_mm": 1.94
+    },
+    {
+      "name": "MB_CB_right",
+      "type": "curved_glue",
+      "part_a": "MB_right",
+      "part_b": "CB_right",
+      "pos_mid": [
+        10.079,
+        -41.967,
+        49.478
+      ],
+      "pos_a": [
+        10.112,
+        -41.81,
+        49.549
+      ],
+      "pos_b": [
+        10.045,
+        -42.123,
+        49.406
+      ],
+      "axis_a_to_b": [
+        -0.2211,
+        -0.8624,
+        -0.4555
+      ],
+      "min_wall_mm": 2.86
+    }
+  ],
+  "left_curved": [
+    {
+      "name": "STR_OLF_left",
+      "type": "curved_glue",
+      "part_a": "STR_left",
+      "part_b": "OLF_left",
+      "pos_mid": [
+        -7.96,
+        30.723,
+        17.446
+      ],
+      "pos_a": [
+        -7.98,
+        30.55,
+        17.465
+      ],
+      "pos_b": [
+        -7.94,
+        30.896,
+        17.426
+      ],
+      "axis_a_to_b": [
+        0.091,
+        0.9948,
+        -0.0456
+      ],
+      "min_wall_mm": 2.28
+    },
+    {
+      "name": "OLF_Isocortex_left",
+      "type": "curved_glue",
+      "part_a": "OLF_left",
+      "part_b": "Isocortex_left",
+      "pos_mid": [
+        -12.906,
+        44.333,
+        41.731
+      ],
+      "pos_a": [
+        -12.68,
+        44.387,
+        41.577
+      ],
+      "pos_b": [
+        -13.131,
+        44.279,
+        41.884
+      ],
+      "axis_a_to_b": [
+        -0.2573,
+        -0.8387,
+        0.48
+      ],
+      "min_wall_mm": 3.08
+    },
+    {
+      "name": "HPF_Isocortex_left",
+      "type": "curved_glue",
+      "part_a": "HPF_left",
+      "part_b": "Isocortex_left",
+      "pos_mid": [
+        -41.977,
+        -17.32,
+        40.676
+      ],
+      "pos_a": [
+        -41.654,
+        -17.272,
+        40.405
+      ],
+      "pos_b": [
+        -42.3,
+        -17.368,
+        40.948
+      ],
+      "axis_a_to_b": [
+        -0.9322,
+        0.2504,
+        0.2612
+      ],
+      "min_wall_mm": 2.91
+    },
+    {
+      "name": "TH_HPF_left",
+      "type": "curved_glue",
+      "part_a": "TH_left_post",
+      "part_b": "HPF_left",
+      "pos_mid": [
+        -25.605,
+        -14.733,
+        42.403
+      ],
+      "pos_a": [
+        -25.166,
+        -14.624,
+        42.227
+      ],
+      "pos_b": [
+        -26.043,
+        -14.843,
+        42.58
+      ],
+      "axis_a_to_b": [
+        -0.7499,
+        -0.4703,
+        0.4652
+      ],
+      "min_wall_mm": 2.78
+    },
+    {
+      "name": "TH_HY_left",
+      "type": "curved_glue",
+      "part_a": "TH_left_ant",
+      "part_b": "HY_left",
+      "pos_mid": [
+        -8.414,
+        1.434,
+        22.499
+      ],
+      "pos_a": [
+        -8.373,
+        1.418,
+        22.668
+      ],
+      "pos_b": [
+        -8.455,
+        1.451,
+        22.33
+      ],
+      "axis_a_to_b": [
+        -0.2179,
+        0.0634,
+        -0.9739
+      ],
+      "min_wall_mm": 2.48
+    },
+    {
+      "name": "TH_MB_left",
+      "type": "curved_glue",
+      "part_a": "TH_left_post",
+      "part_b": "MB_left_ant",
+      "pos_mid": [
+        -10.815,
+        -12.585,
+        36.976
+      ],
+      "pos_a": [
+        -10.872,
+        -12.425,
+        36.935
+      ],
+      "pos_b": [
+        -10.758,
+        -12.745,
+        37.018
+      ],
+      "axis_a_to_b": [
+        0.3118,
+        -0.9129,
+        0.2632
+      ],
+      "min_wall_mm": 2.97
+    },
+    {
+      "name": "MB_HB_left",
+      "type": "curved_glue",
+      "part_a": "MB_left_post",
+      "part_b": "HB_left",
+      "pos_mid": [
+        -11.401,
+        -24.282,
+        24.091
+      ],
+      "pos_a": [
+        -11.588,
+        -24.16,
+        24.181
+      ],
+      "pos_b": [
+        -11.214,
+        -24.403,
+        24.001
+      ],
+      "axis_a_to_b": [
+        0.5908,
+        -0.7979,
+        -0.1195
+      ],
+      "min_wall_mm": 0.93
+    },
+    {
+      "name": "MB_CB_left",
+      "type": "curved_glue",
+      "part_a": "MB_left_post",
+      "part_b": "CB_left",
+      "pos_mid": [
+        -10.822,
+        -41.787,
+        48.704
+      ],
+      "pos_a": [
+        -10.853,
+        -41.629,
+        48.77
+      ],
+      "pos_b": [
+        -10.791,
+        -41.946,
+        48.637
+      ],
+      "axis_a_to_b": [
+        0.1972,
+        -0.8964,
+        -0.3969
+      ],
+      "min_wall_mm": 3.06
+    }
+  ]
+}
